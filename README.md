@@ -1,4 +1,4 @@
-# Phần A — Thiết lập Flow Vibe Coding & Pilot
+# Phần A - Thiết lập Flow Vibe Coding & Pilot
 
 Tài liệu này giới thiệu phần **Flow** (quy trình phát triển có hỗ trợ AI) và bộ kiểm thử thí điểm **Pilot** do mình thực hiện, đồng thời hướng dẫn cách cài đặt môi trường và chạy kiểm thử.
 
