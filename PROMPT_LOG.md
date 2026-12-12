@@ -13,7 +13,7 @@ Công cụ dùng trong phiên triển khai là OpenAI Codex (họ GPT‑6). Phi�
 
 Đầu vào kèm theo là đề bài Word đã đọc trong cùng phiên. Kết quả là sáu chương Phần B có mã, đặc tả, phân tích, test và demo. Nhật ký chi tiết ghi các yêu cầu trích từ đề, các quyết định triển khai và lỗi quan sát được trong quá trình Codex viết mã và kiểm thử.
 - [Chương 1](chapters/ch1_linear_algebra/prompts.md)- Ma trận-Định Thức
-- [Chương 2](chapters/ch2/prompts.md)- Không gian Vectơ và Ánh xạ tuyến tính
+- [Chương 2](chapters/ch2_vector_spaces/prompts.md)- Không gian Vectơ và Ánh xạ tuyến tính
 - [Chương 5](chapters/ch5_optimization/prompts.md) — GD/Newton và lỗi Armijo ở ngoài miền.
 - [Chương 6](chapters/ch6_estimation/prompts.md) — MLE và lỗi diễn giải kích thước mẫu.
 
