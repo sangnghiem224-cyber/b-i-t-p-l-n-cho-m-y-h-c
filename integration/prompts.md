@@ -20,4 +20,4 @@
 
 \- Kết quả cuối: 10/10 test qua; toàn kho 250 test qua.
 
-\- Người duyệt: [ ] (thành viên phụ trách Phần C)
+\- Người duyệt: [ Nghiêm Xuân Sang ] 
