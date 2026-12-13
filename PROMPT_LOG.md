@@ -14,4 +14,4 @@ File này là mục lục của toàn bộ nhật ký prompt trong kho và ghi c
 | Chương 5: Tối ưu hóa | OpenAI Codex (họ GPT-6) | [chapters/ch5_optimization/prompts.md](chapters/ch5_optimization/prompts.md) |
 | Chương 6: Ước lượng | OpenAI Codex (họ GPT-6) | [chapters/ch6_estimation/prompts.md](chapters/ch6_estimation/prompts.md) |
 | Phần C1: Mini-pipeline | Claude Code, Claude Opus 5.5 | [integration/prompts.md](integration/prompts.md) |
-| Phần C2: Phản tư | Claude Code, Claude Opus 5.5 (soạn bản nháp báo cáo) | mục 3.3 bên dưới, bản nộp là [reflection.pdf](reflection.pdf) |
+| Phần C2: Phản tư | Claude Code, Claude Opus 5.5  |  bản nộp là [reflection.pdf](reflection.pdf) |
