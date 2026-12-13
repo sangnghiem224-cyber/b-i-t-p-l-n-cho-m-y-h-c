@@ -2,7 +2,7 @@
 
 File này là mục lục của toàn bộ nhật ký prompt trong kho và ghi các phiên AI không thuộc riêng một chương nào. Nhật ký chi tiết của từng phần nằm trong file `prompts.md` của phần đó.
 
-## 1. Nhật ký theo từng phần
+ Nhật ký theo từng phần
 
 | Phần | Công cụ AI | Nhật ký chi tiết |
 |---|---|---|
