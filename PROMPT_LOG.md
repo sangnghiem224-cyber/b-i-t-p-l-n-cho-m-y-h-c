@@ -1,21 +1,17 @@
-## Nhật ký Prompt Phần A – Flow & Pilot (Trần Quốc Huy)
-Công cụ dùng cho phiên triển khai là Claude (Sonnet 5.5).
-- [Phần A — Flow & Pilot](flow/prompts.md) — Thiết lập quy trình vibe coding (RULES, checklist, risks) và kiểm thử bộ pilot thống kê cơ bản (8/8 test passed, lưu ý ổn định số học).
-- Tôi là Trần Quốc Huy-080207015032 tôi làm phần Flow
-# Nhật ký hỗ trợ AI
+# Nhật ký sử dụng AI (PROMPT_LOG)
 
-Công cụ dùng trong phiên triển khai là OpenAI Codex (họ GPT‑6). Phiên làm việc không cung cấp mã bản dựng cụ thể của model.
+File này là mục lục của toàn bộ nhật ký prompt trong kho và ghi các phiên AI không thuộc riêng một chương nào. Nhật ký chi tiết của từng phần nằm trong file `prompts.md` của phần đó.
 
-## Yêu cầu của người dùng
+## 1. Nhật ký theo từng phần
 
-> tôi được mời vào repos github này rồi: [https://github.com/sangnghiem224-cyber/b-i-t-p-l-n-cho-m-y-h-c](https://github.com/sangnghiem224-cyber/b-i-t-p-l-n-cho-m-y-h-c)
-> đây là mã nguồn của chương 1,2,3,4,5,6 phần b
-
-Đầu vào kèm theo là đề bài Word đã đọc trong cùng phiên. Kết quả là sáu chương Phần B có mã, đặc tả, phân tích, test và demo. Nhật ký chi tiết ghi các yêu cầu trích từ đề, các quyết định triển khai và lỗi quan sát được trong quá trình Codex viết mã và kiểm thử.
-- [Chương 1](chapters/ch1_linear_algebra/prompts.md)- Ma trận-Định thức
-- [Chương 2](chapters/ch2_vector_spaces/prompts.md)- Không gian vectơ và ánh xạ tuyến tính
-- [Chương 3](chapters/ch3_matrix_calculus/prompts.md).- Giải tích ma trận
-- [Chương 4](chapters/ch4_probability/prompts.md).- Những nội dung cần thiết về xác suất 
-- [Chương 5](chapters/ch5_optimization/prompts.md) — GD/Newton và lỗi Armijo ở ngoài miền.
-- [Chương 6](chapters/ch6_estimation/prompts.md) — MLE và lỗi diễn giải kích thước mẫu.
-
+| Phần | Công cụ AI | Nhật ký chi tiết |
+|---|---|---|
+| Phần A: Flow | Claude (Claude Sonnet 5.5)  | [flow/prompts.md](flow/prompts.md) |
+| Chương 1: Ma trận - Định thức | Claude Code, Claude Opus 5.5 | [chapters/ch1_linear_algebra/prompts.md](chapters/ch1_linear_algebra/prompts.md) |
+| Chương 2: Không gian vector | Claude Code, Claude Opus 5.5 | [chapters/ch2_vector_spaces/prompts.md](chapters/ch2_vector_spaces/prompts.md) |
+| Chương 3: Giải tích ma trận | Claude Code, Claude Opus 5.5 | [chapters/ch3_matrix_calculus/prompts.md](chapters/ch3_matrix_calculus/prompts.md) |
+| Chương 4: Xác suất (tự học) | Claude Code, Claude Opus 5.5 | [chapters/ch4_probability/prompts.md](chapters/ch4_probability/prompts.md) |
+| Chương 5: Tối ưu hóa | OpenAI Codex (họ GPT-6) | [chapters/ch5_optimization/prompts.md](chapters/ch5_optimization/prompts.md) |
+| Chương 6: Ước lượng | OpenAI Codex (họ GPT-6) | [chapters/ch6_estimation/prompts.md](chapters/ch6_estimation/prompts.md) |
+| Phần C1: Mini-pipeline | Claude Code, Claude Opus 5.5 | [integration/prompts.md](integration/prompts.md) |
+| Phần C2: Phản tư | Claude Code, Claude Opus 5.5 (soạn bản nháp báo cáo) | mục 3.3 bên dưới, bản nộp là [reflection.pdf](reflection.pdf) |
